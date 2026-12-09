@@ -1,41 +1,44 @@
+
 # 4-DOF Robotic Arm for Pick-and-Place Operations
 
 ## Project Overview
-This project focuses on the design and development of a 4-DOF robotic arm for automated pick-and-place operations. The system uses an ESP32 controller and four servo motors to perform controlled arm movements and object handling.
+This project focuses on the design and development of a 4-DOF robotic arm for pick-and-place operations using an ESP32 controller and four servo motors.
 
-## Objectives
-- Develop a low-cost 4-DOF robotic arm.
-- Control the base, shoulder, elbow, and gripper movements.
-- Implement basic forward kinematics.
-- Demonstrate smooth joint-angle trajectories.
-- Perform pick-and-place operations.
+The robotic arm demonstrates controlled movement of the base, shoulder, elbow, and gripper to pick up and transfer objects.
 
-## Components Used
-- ESP32 Controller
-- Four Servo Motors
-- Robotic Arm Links and Gripper
-- 4 × AA Battery Pack
-- Connecting Wires
-
-## Software and Technologies
-- Arduino IDE
+## Technologies Used
 - ESP32
-- Servo Control (PWM)
+- Arduino Programming (C/C++)
+- Servo Motors
+- PWM Servo Control
 - Forward Kinematics
-- Inverse Kinematics (optional coordinate control)
 - Trajectory Planning
 
-## System Workflow
-1. Program joint angles in Arduino IDE.
-2. Upload the code to the ESP32.
-3. Generate servo control signals.
-4. Move the arm towards the object.
-5. Grip and lift the object.
-6. Transfer it to the target.
-7. Release the object and return home.
+## Hardware Components
+- ESP32 Controller
+- 4 Servo Motors
+- Robotic Arm Links
+- Gripper
+- 4 × AA Battery Pack
 
-## Mathematical Model
-The project uses forward kinematics to estimate gripper position from joint angles and smooth joint-angle trajectories for controlled movement.
+## Project Demonstration
+
+### Demo Videos
+https://drive.google.com/drive/folders/1YMnE-NhhrmNVBCXTN9PBl3JOQHcPTVn4?usp=drive_link
+
+
+## Source Code
+[View ESP32 Source Code](4DOF_Robotic_Arm_ESP32_Starter.ino)
+
+## Pick-and-Place Sequence
+1. Home position
+2. Move above the object
+3. Lower the arm
+4. Close the gripper
+5. Lift the object
+6. Transfer to target
+7. Lower and release
+8. Return to home position
 
 ## Team Members
 - Aswanthika A V
@@ -43,9 +46,3 @@ The project uses forward kinematics to estimate gripper position from joint angl
 
 ## Institution
 Vellore Institute of Technology, Chennai
-
-## Applications
-- Educational robotics
-- Pick-and-place automation
-- Robotics prototyping
-- Basic industrial automation concepts
